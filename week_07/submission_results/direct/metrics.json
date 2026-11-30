@@ -1,0 +1,36 @@
+{
+  "dataset": "ProverQA",
+  "label": "direct",
+  "mode": "direct",
+  "judge": "label_accuracy",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "adapter": null,
+  "data_sha256": "0855bd8fff5aea7bdf42345279dbcdfb2fbe2dda66c294745c5937d252783e4c",
+  "complete": true,
+  "evaluation_id_sha256": "318bf8bce96468a61e11cdd7665e081ebdbfda135503a89b837b0629fb674ba0",
+  "subset": false,
+  "n": 1500,
+  "correct": 838,
+  "accuracy_percent": 55.86666666666667,
+  "invalid_count": 0,
+  "by_difficulty": {
+    "easy": {
+      "n": 500,
+      "correct": 348,
+      "accuracy_percent": 69.6,
+      "invalid_count": 0
+    },
+    "medium": {
+      "n": 500,
+      "correct": 279,
+      "accuracy_percent": 55.8,
+      "invalid_count": 0
+    },
+    "hard": {
+      "n": 500,
+      "correct": 211,
+      "accuracy_percent": 42.2,
+      "invalid_count": 0
+    }
+  }
+}

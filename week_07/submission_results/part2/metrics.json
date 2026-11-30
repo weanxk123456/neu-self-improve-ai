@@ -1,0 +1,36 @@
+{
+  "dataset": "ProverQA",
+  "label": "part2",
+  "mode": "flow-grpo",
+  "judge": "label_accuracy",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "adapter": "/scratch/chen.xiangzh/agentflow_project/results_part2/train_part2/adapter_final",
+  "data_sha256": "0855bd8fff5aea7bdf42345279dbcdfb2fbe2dda66c294745c5937d252783e4c",
+  "complete": true,
+  "evaluation_id_sha256": "318bf8bce96468a61e11cdd7665e081ebdbfda135503a89b837b0629fb674ba0",
+  "subset": false,
+  "n": 1500,
+  "correct": 913,
+  "accuracy_percent": 60.86666666666667,
+  "invalid_count": 0,
+  "by_difficulty": {
+    "easy": {
+      "n": 500,
+      "correct": 421,
+      "accuracy_percent": 84.2,
+      "invalid_count": 0
+    },
+    "medium": {
+      "n": 500,
+      "correct": 283,
+      "accuracy_percent": 56.6,
+      "invalid_count": 0
+    },
+    "hard": {
+      "n": 500,
+      "correct": 209,
+      "accuracy_percent": 41.8,
+      "invalid_count": 0
+    }
+  }
+}
