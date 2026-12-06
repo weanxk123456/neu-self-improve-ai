@@ -1,0 +1,13 @@
+{
+  "train": [
+    {"name":"balance-slow","goal":"balance","push":0.18,"drag":0.8,"axis":1},
+    {"name":"balance-reversed","goal":"balance","push":0.21,"drag":0.7,"axis":-1},
+    {"name":"reach-right","goal":"right","push":0.16,"drag":0.85,"axis":1},
+    {"name":"reach-left","goal":"left","push":0.20,"drag":0.8,"axis":1}
+  ],
+  "eval": [
+    {"name":"balance-unseen-physics","goal":"balance","push":0.13,"drag":0.92,"axis":1},
+    {"name":"reach-right-reversed","goal":"right","push":0.18,"drag":0.75,"axis":-1},
+    {"name":"brake-unseen-goal","goal":"brake","push":0.20,"drag":0.85,"axis":1}
+  ]
+}
